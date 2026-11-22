@@ -17,6 +17,7 @@
     gopls
     google-chrome
     jdt-language-server
+    karere
     lazygit
     lemminx
     libreoffice
