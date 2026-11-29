@@ -6,6 +6,7 @@
 
   environment.systemPackages = with pkgs; [
     clang
+    claude
     claude-code
     direnv
     discord
@@ -32,6 +33,7 @@
     prettier
     python314
     ripgrep
+    rsync
     ruby
     simple-scan
     spotify
