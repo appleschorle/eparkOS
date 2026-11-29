@@ -6,7 +6,6 @@
 
   environment.systemPackages = with pkgs; [
     clang
-    claude
     claude-code
     direnv
     discord
