@@ -29,6 +29,7 @@
     nixfmt
     nodejs
     obsidian
+    oxlint
     prettier
     python314
     ripgrep
@@ -40,7 +41,6 @@
     tmux
     tree-sitter
     typescript
-    typescript-language-server
     vlc
     zoxide
     zsh-autosuggestions
