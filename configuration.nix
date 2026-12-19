@@ -39,6 +39,8 @@
     stylua
     tmux
     tree-sitter
+    typescript
+    typescript-language-server
     vlc
     zoxide
     zsh-autosuggestions
