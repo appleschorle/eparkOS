@@ -11,6 +11,7 @@
     discord
     evolution
     firefox
+    gh
     ghostty
     git
     go
